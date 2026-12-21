@@ -316,6 +316,7 @@ Text-to-image generation and editing — from full-featured web interfaces to th
 | [lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet) | [![stars](https://img.shields.io/github/stars/lllyasviel/ControlNet?style=flat-square)](https://github.com/lllyasviel/ControlNet/stargazers) | Framework and models for controlling diffusion-based image generation with additional visual conditions. |
 | [Ideogram](https://ideogram.ai) | <img src="https://www.google.com/s2/favicons?domain=ideogram.ai&sz=32" width="16" height="16" alt="favicon"> | AI image generation platform particularly known for typography, posters, and graphic design. |
 | [Recraft](https://www.recraft.ai) | <img src="https://www.google.com/s2/favicons?domain=recraft.ai&sz=32" width="16" height="16" alt="favicon"> | AI design platform for generating images, illustrations, vectors, and brand assets. |
+| [Nexior](https://github.com/AceDataCloud/Nexior) | [![stars](https://img.shields.io/github/stars/AceDataCloud/Nexior?style=flat-square)](https://github.com/AceDataCloud/Nexior/stargazers) | Self-hostable web workspace for drafting and editing reference images through a metered AI API. |
 
 ### Video Generation
 
